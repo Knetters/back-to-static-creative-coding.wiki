@@ -43,3 +43,25 @@ img {
     margin-top: -200%;
 }
 ```
+
+De waterdruppel is een png'tje dat animeert doormiddel van keyframes:
+
+```css
+.water-drup {
+    width: 1rem;
+    z-index: 100;
+    transform: translateY(-90vw);
+    margin-left: 30%;
+    /* border: 3px solid red; */
+    animation: fall 2s ease-in infinite;
+}
+
+@keyframes fall {
+    0% {
+        transform: translateY(-60vw);
+    }
+    100% {
+        transform: translateY(0vw);
+    }
+}
+```
