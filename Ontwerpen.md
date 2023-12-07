@@ -1,3 +1,4 @@
+# Week 1
 ## Breakdown schets
 
 ![image](https://github.com/Knetters/back-to-static-creative-coding/assets/60781257/20a590b0-6efb-4bdf-b587-fa1c62702b57)
