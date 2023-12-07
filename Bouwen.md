@@ -8,7 +8,7 @@ Eenmaal de afbeeldingen gemaakt moet ik ze in de juiste volgorde tonen op de web
 
 Zo worden ze ingeladen:
 
-```javascript
+```html
 <section>
     <img class="cave-ground" src="/assets/footergrot1.png" alt="">
     <!-- <img class="water-drup" src="/assets/drup.png" alt=""> -->
@@ -18,7 +18,7 @@ Zo worden ze ingeladen:
 
 En zo worden ze gestyled:
 
-```javascript
+```css
 section {
     margin-top: 10rem;
     margin-bottom: -2rem;
