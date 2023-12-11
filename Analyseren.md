@@ -16,3 +16,10 @@ Nu had ik mijn thema een beetje opgesplitst en ik ga bij ieder onderdeel uitlegg
 * Gravitational: Ik wil een waterdruppel maken die vanaf het plafond in het water valt. Dit ben ik van plan om te doen met keyframes. Alleen html en css dus.
 * folk botanical: Ik wil wortels in de grot van het plafond laten hangen.
 * Footer: In de zelfde style als de header wil ik een footer maken die bij de huisstyle past.
+
+# Week 2
+## Ontwerpen
+
+![Screenshot 2023-12-08 at 12 17 54](https://github.com/Knetters/back-to-static-creative-coding/assets/60781257/8f79fcda-f8d2-4c73-bc0d-9f148d43b39d)
+
+## Plan
