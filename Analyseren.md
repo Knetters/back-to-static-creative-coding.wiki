@@ -18,7 +18,7 @@ Nu had ik mijn thema een beetje opgesplitst en ik ga bij ieder onderdeel uitlegg
 * Footer: In de zelfde style als de header wil ik een footer maken die bij de huisstyle past.
 
 # Week 2
-## Ontwerpen
+## Onderwerp
 
 ![Screenshot 2023-12-08 at 12 17 54](https://github.com/Knetters/back-to-static-creative-coding/assets/60781257/8f79fcda-f8d2-4c73-bc0d-9f148d43b39d)
 
@@ -27,3 +27,8 @@ Het thema voor de tweede week was: Horrific experimental escapist button. Ik zie
 ## Plan
 
 Ik ben van plan om een plaatje van een monster achter een knop te laten animeren wanneer je op de knop drukt. Wanneer je over de knop hovered dan komt er een knipperende rode box shadow achter als een soort alarm.
+
+# Week 3
+## Onderwerp
+
+## Plan
