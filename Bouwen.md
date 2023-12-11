@@ -71,3 +71,8 @@ De waterdruppel is een png'tje dat animeert doormiddel van keyframes:
 Ik heb mijn code in een molecule geschreven als component. Er zit geen JavaScript in dus het is heel erg progressieve enhanced. Daarnaast is het super goed schaalbaar omdat het twee zelf gemaakte afbeeldingen zijn die ik over elkaar leg. Ik had dus zelf in de hand hoe breed en lang alles moest zijn zodat ik het responsive kon maken en makkelijk kon implementeren voor mobiel. Er zit daarom ook geen media query in!
 
 Ik heb rekening gehouden met het kleurgebruik van de opdrachtgever.
+
+# Week 2
+
+## Tekening
+## Animatie
