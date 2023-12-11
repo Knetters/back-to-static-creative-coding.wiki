@@ -22,4 +22,8 @@ Nu had ik mijn thema een beetje opgesplitst en ik ga bij ieder onderdeel uitlegg
 
 ![Screenshot 2023-12-08 at 12 17 54](https://github.com/Knetters/back-to-static-creative-coding/assets/60781257/8f79fcda-f8d2-4c73-bc0d-9f148d43b39d)
 
+Het thema voor de tweede week was: Horrific experimental escapist button. Ik zie meteen een monster die ontsnapt is uit een lab voor me.
+
 ## Plan
+
+Ik ben van plan om een plaatje van een monster achter een knop te laten animeren wanneer je op de knop drukt. Wanneer je over de knop hovered dan komt er een knipperende rode box shadow achter als een soort alarm.
