@@ -8,7 +8,7 @@ Mijn breakdown schets bestaat uit twee afbeeldingen die over elkaar lopen met de
 # Week 2
 ## Breakdown schets
 
-<img width="429" alt="image" src="https://github.com/Knetters/back-to-static-creative-coding/assets/60781257/f1e2c587-ec16-4943-b235-52daca2ccd72">
+<img width="581" alt="image" src="https://github.com/Knetters/back-to-static-creative-coding/assets/60781257/7ca800d4-88c3-4f63-942e-f3ad891883e5">
 
 Ik heb hier een tekening van een monster gemaakt waarvan ik denk dat het wel horrific is. Ook heeft het tentakels en dat is toch vaak het eerste waar ik aan denk als ik experimentalist denk als het gaat om gekke dieren die in een lab gemaakt worden.
 
