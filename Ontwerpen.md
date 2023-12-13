@@ -8,11 +8,13 @@ Mijn breakdown schets bestaat uit twee afbeeldingen die over elkaar lopen met de
 # Week 2
 ## Breakdown schets
 
+<img width="630" alt="image" src="https://github.com/Knetters/back-to-static-creative-coding/assets/60781257/3d111637-5164-4001-a950-c1dfdd505bc8">
+
+# Week 3
+## Breakdown schets
+
 <img width="581" alt="image" src="https://github.com/Knetters/back-to-static-creative-coding/assets/60781257/7ca800d4-88c3-4f63-942e-f3ad891883e5">
 
 Ik heb hier een tekening van een monster gemaakt waarvan ik denk dat het wel horrific is. Ook heeft het tentakels en dat is toch vaak het eerste waar ik aan denk als ik experimentalist denk als het gaat om gekke dieren die in een lab gemaakt worden.
 
 Het is de bedoeling dat ik met een keyframe het plaatje van een hoogte en breedte van 0 naar 100% animeer en dat je het plaatje dan ziet trillen achter de knop.
-
-# Week 3
-## Breakdown schets
