@@ -74,5 +74,43 @@ Ik heb rekening gehouden met het kleurgebruik van de opdrachtgever.
 
 # Week 2
 
-## Tekening
 ## Animatie
+De animatie zit hem in de muis. Dit is iets wat ik nog nooit eerder heb gedaan dus het is wel een leuke uitdaging. 
+Dit is de code die voor de sparkel zorgt:
+
+```javascript
+menu.addEventListener('mousemove', createSparkle);
+  function createSparkle(event) {
+    if (!canSparkle) return;
+
+    const sparkle = document.createElement('div');
+    sparkle.classList.add('sparkle');
+    sparkle.style.left = `${event.clientX}px`;
+    sparkle.style.top = `${event.clientY}px`;
+    menu.appendChild(sparkle);
+    
+    sparkle.addEventListener('animationend', () => {
+    sparkle.remove();
+    canSparkle = true;
+  });
+
+  setTimeout(() => {
+    sparkle.remove();
+    canSparkle = true;
+  }, 500); // Adjust this time to control the delay between sparkles
+}
+```
+
+Deze code zorgt ervoor dat wanneer je met de muis beweegt binnen het menu-element op een webpagina, er een schitteringseffect ontstaat op de plek waar de muis zich bevindt. Dit wordt bereikt door een event listener toe te voegen aan het menu-element voor het 'mousemove'-event. Telkens wanneer de muis beweegt, wordt de functie createSparkle uitgevoerd.
+
+De functie createSparkle maakt een nieuw HTML-element aan (een div), voegt een CSS-klasse 'sparkle' toe en plaatst dit element op de positie waar de muis zich bevindt binnen het menu. Vervolgens wordt dit element toegevoegd aan het menu.
+
+Het effect van de schittering wordt gemaakt door twee acties:
+
+1. Een event listener wordt toegevoegd aan de schittering (het sparkle-element) die reageert wanneer de CSS-animatie is beëindigd (animationend). Zodra de animatie eindigt, wordt het sparkle-element verwijderd en wordt de mogelijkheid om opnieuw te schitteren ingeschakeld (canSparkle wordt weer true).
+
+2. Na een bepaalde tijd (hier ingesteld op 500 milliseconden met setTimeout), wordt het sparkle-element verwijderd, en de mogelijkheid om opnieuw te schitteren wordt ingeschakeld.
+
+De variabele canSparkle wordt gebruikt om te voorkomen dat meerdere schitteringen tegelijkertijd plaatsvinden voordat de vorige is voltooid.
+
+Je kunt de duur van het schitteringseffect aanpassen door de waarde van 500 in de setTimeout-functie te veranderen naar een andere waarde, om de pauze tussen de schitteringen te vergroten of te verkleinen.
