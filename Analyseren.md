@@ -22,7 +22,11 @@ Nu had ik mijn thema een beetje opgesplitst en ik ga bij ieder onderdeel uitlegg
 
 ![Screenshot 2023-12-13 at 11 03 41](https://github.com/Knetters/back-to-static-creative-coding/assets/60781257/26dfb60e-39af-4f20-a7ae-65565a44285b)
 
+Voor week twee waren de woorden die gegenereerd konden worden aangepast. Mijn resultaat was Magical mystical fullscreen menu waarvan "fullscreen menu" dus een nieuw onderdeel was. Ik denk wel dat magical en mytical een beetje het zelfde zijn dus ik moet goed kijken wat ik daarmee kan doen. Mijn idee is al een soort magisch bos als achtergrond met mist er overheen. Misschien met elven letters en een effect op de muis?
+
 ## Plan
+
+Ik heb zitten brainstormen en mij lijkt het dus leuk om een oud bos te maken met een mist er overheen. Dit zal dan de achtergrond worden van het fullscreen menu. Ik wil ook de muis laten sparkelen als de gebruiker beweegt en de zelfde sparkel moet terug komen als de gebruiker over een element in het menu hoverd.
 
 # Week 3
 ## Onderwerp
