@@ -114,3 +114,17 @@ Het effect van de schittering wordt gemaakt door twee acties:
 De variabele canSparkle wordt gebruikt om te voorkomen dat meerdere schitteringen tegelijkertijd plaatsvinden voordat de vorige is voltooid.
 
 Je kunt de duur van het schitteringseffect aanpassen door de waarde van 500 in de setTimeout-functie te veranderen naar een andere waarde, om de pauze tussen de schitteringen te vergroten of te verkleinen.
+
+In de CSS staat dan dit:
+```css
+.sparkle {
+  position: absolute;
+  width: 1rem;
+  height: 1rem;
+  background: radial-gradient(circle, #fbf4c3e6 20%, transparent 80%);
+  animation: sparkle 10s ease-in-out infinite;
+  pointer-events: none;
+}
+```
+
+Ik had nog nooit gewerkt met `${event.clientX}px` en de dingen die daar bij komen kijken. Ik had dus veel aan [deze instrudites](https://developer.mozilla.org/en-US/docs/Web/API/MouseEvent/clientX).
