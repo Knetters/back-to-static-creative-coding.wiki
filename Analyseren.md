@@ -33,8 +33,8 @@ Ik heb zitten brainstormen en mij lijkt het dus leuk om een oud bos te maken met
 
 ![Screenshot 2023-12-08 at 12 17 54](https://github.com/Knetters/back-to-static-creative-coding/assets/60781257/8f79fcda-f8d2-4c73-bc0d-9f148d43b39d)
 
-Het thema voor de tweede week was: Horrific experimental escapist button. Ik zie meteen een monster die ontsnapt is uit een lab voor me.
+Ik had ONDERWERP. Ik wist al wat een sunrise was dus daar hoefde ik niks voor op te zoeken. Ik heb gekeken naar afbeeldingen van blurs en gradients en die kan ik heel mooi combineren met een sunrise. Ik vind ook dan een gradient wel een beetje een blur is van verschillende kleuren dus dat komt goed uit. 
 
 ## Plan
 
-Ik ben van plan om een plaatje van een monster achter een knop te laten animeren wanneer je op de knop drukt. Wanneer je over de knop hovered dan komt er een knipperende rode box shadow achter als een soort alarm.
+Ik ben van plan om de achtergrond van de header te veranderen in een dynamische zondsondergang die mee gaat met je muis. Ik heb op het internet wat code gevonden dus die kan ik gebruiken!
