@@ -5,7 +5,7 @@
 
 Mijn breakdown schets bestaat uit twee afbeeldingen die over elkaar lopen met de bijbehorende styling. Ik ga het zo stylen dat ze over elkaar vallen met de juiste z-index. De druppels die naar beneden vallen ga ik maken met keyframes. Dit zal ook een png'tje worden.
 
-### Uitleg schets
+### Uitleg
 Op deze manier voeg ik wat toe aan de website en zorg ik er voor dat er evenwicht zit zowel als in de geïllustreerde header als in de geïllustreerde footer. Ook is dit iets waar Mees (De opdrachtgever) en wij als team het over gehad hebben, namelijk; We willen door creative coding de website wat speelser maken en wat meer als een geheel vormen. "Iets met een druppel die valt" is precies wat er gezegd werd. Mij lijkt dit een heel goed ontwerp om dit te realiseren. 
 
 # Week 2
